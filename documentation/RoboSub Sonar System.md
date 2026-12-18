@@ -10,7 +10,7 @@
 
 ## Description
 
-Hydroxide is our custom built sonar system for our AUV, Sleepy Fishy 3.0. It gets sound from the Pinger and modifies to be useful to the AUV.
+Hydroxide is our custom-built sonar system for our AUV, Sleepy Fishy 3.0. It gets sound from the Pinger and modifies to be useful to the AUV.
 
 ## Applications
 
