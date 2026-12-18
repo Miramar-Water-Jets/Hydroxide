@@ -99,8 +99,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "icon": "lucide-ghost",
+              "title": "git-view"
             }
           },
           {
@@ -201,6 +201,7 @@
   },
   "active": "75cee8b52ced5dc2",
   "lastOpenFiles": [
+    "compile_commands.json",
     "Untitled.base",
     "documentation/RoboSub Sonar System.md",
     "README.md",

@@ -42,6 +42,10 @@ Pinger (25kHz - 40kHz) - Sound Source
     ↓
 Hydrophone (Aquarian H1A/H2D) - Sound Listener
     ↓
+AC-DC Convertor
+    ↓
+Over/Under Voltage Shield
+    ↓
 High Input Buffer
 	↓
 Preamplifier
